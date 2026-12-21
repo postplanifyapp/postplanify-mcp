@@ -4,6 +4,8 @@
 
 <h1 align="center">PostPlanify MCP Server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-postplanifyapp-postplanify-mcp-9ed83ea3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-postplanifyapp-postplanify-mcp-9ed83ea3)
+
 <p align="center">
   Schedule social media posts, plan your content calendar and track analytics from Claude, ChatGPT, Cursor, Cline or any MCP client.
 </p>
